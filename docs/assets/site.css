@@ -302,6 +302,7 @@ svg .mid { text-anchor: middle; }
 .f-snapd .logo { width: min(13.5rem, 58%); rotate: 7deg; }
 .f-snapd .pen { margin-top: 2rem; }
 .f-tuned .num { position: relative; z-index: 2; margin-top: 1.8rem; font-size: clamp(2.2rem, 4.4vw, 3.9rem); white-space: nowrap; rotate: -1.5deg; }
+.f-tuned .typed { position: relative; z-index: 2; max-width: 31rem; margin-top: .9rem; }
 .f-snapd .redact { width: 5.6em; }
 .f-snapd .redact { background: #fff; }
 .f-tuned { --bg: var(--paper); }
@@ -318,7 +319,7 @@ svg .mid { text-anchor: middle; }
 .f-mysql .logo { width: min(19rem, 74%); rotate: -6deg; }
 .f-mysql .pen { font-size: clamp(2.4rem, 4.2vw, 3.7rem); line-height: .95; rotate: 2deg; }
 @media (min-width: 761px) {
-  .f-snapd { padding: 2.4rem 1.5rem 3rem 9%; }
+  .f-snapd { display: grid; align-content: center; justify-items: start; padding: 2.4rem 1.5rem 3rem 9%; }
   .f-tuned .hsh { right: 11%; top: 15%; width: min(13rem, 26%); }
   .f-tuned { padding: 3.6rem 2rem 2.2rem 3rem; }
   .f-mysql { flex-wrap: nowrap; gap: clamp(2rem, 5vw, 4.5rem); padding: 2.2rem 2rem 2.8rem 13%; }
