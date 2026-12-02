@@ -14,8 +14,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=f4cf085bcc">
-<script src="assets/site.js?v=52b8136f3d" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=2c4c780f99">
+<script src="assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
 
@@ -453,21 +453,15 @@
     </section>
   </div>
 
-  <section class="fr f-zephyr" data-embargo="2026-12-01">
+  <section class="fr f-zephyr">
     <h2 class="sr">Zephyr Project</h2>
-    <div class="art"><svg class="drawing" viewBox="0 0 640 240" role="img" aria-label="zephyr kite logo under tape: embargoed until 2026-12-01">
+    <div class="art"><svg class="drawing" viewBox="0 0 640 240" role="img" aria-label="zephyr kite logo, with two torn-off ends of hazard tape left on it">
         <use href="#m-zephyr-kite" x="20" y="0" width="270" height="160"/>
         <use href="#m-zephyr-word" x="300" y="26" width="310" height="80"/>
-        <g class="embargo-tape">
-          <g transform="rotate(4 320 190)"><rect x="-12" y="178" width="664" height="30" fill="url(#hazard)" stroke="#000" stroke-width="3"/></g>
-          <g transform="rotate(-5 320 160)">
-            <rect x="-12" y="134" width="664" height="54" fill="url(#hazard)" stroke="#000" stroke-width="3"/>
-            <rect class="yl" x="96" y="142" width="448" height="38"/>
-            <text class="hand mid" x="320" y="175" font-size="42">embargoed until 2026-12-01</text>
-          </g>
-        </g>
+        <g transform="rotate(-5 320 160)"><path d="M-12,134 L88,134 L80,145 L96,152 L83,163 L99,172 L86,188 L-12,188 Z" fill="url(#hazard)" stroke="#000" stroke-width="3" stroke-linejoin="round"/></g>
+        <g transform="rotate(4 320 190)"><path d="M652,178 L566,178 L574,186 L559,192 L571,199 L561,208 L652,208 Z" fill="url(#hazard)" stroke="#000" stroke-width="3" stroke-linejoin="round"/></g>
       </svg></div>
-    <p class="sub"><a href="https://github.com/D7EAD/CVE-2026-86086">CVE-2026-86086</a><span data-embargo-text> is under embargo. nothing to read yet.</span></p>
+    <p class="sub"><a href="https://github.com/D7EAD/CVE-2026-86086">CVE-2026-86086</a> the getsockopt() syscall verifier reads through a user thread's optlen pointer without checking it. one call halts the whole system. fixed in 4.3.2 and 4.5.0</p>
   </section>
 
 </main>
