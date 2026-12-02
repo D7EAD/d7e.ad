@@ -191,13 +191,22 @@ svg .mid { text-anchor: middle; }
 
 .f-nxp { --bg: var(--cyan); }
 .f-nxp .art { width: min(52rem, 100%); margin-left: auto; }
-.f-nxp .lines { max-width: 44rem; }
-.f-nxp .lines .pen { margin-top: 1.4rem; rotate: -1.5deg; }
-.f-nxp .lines .redact { width: 6.4em; }
+.f-nxp .cores { width: min(33rem, 100%); margin: 1.6rem auto 0 0; }
+.f-nxp .nx { max-width: 25rem; }
+.f-nxp .nx--a { rotate: -1.5deg; }
+.f-nxp .nx--b { margin: 1.5rem 0 0 auto; rotate: 1.2deg; }
+.f-nxp .nx-also { margin-top: 2.6rem; rotate: -1.5deg; }
+.f-nxp .nx--c { margin-top: 1.4rem; rotate: 1.4deg; }
+.f-nxp .nx--d { margin: 1.5rem 0 0 auto; rotate: -1.2deg; }
 @media (min-width: 1000px) {
-  .f-nxp { display: grid; grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); gap: 2rem; align-items: end; }
-  .f-nxp .art { grid-column: 2; grid-row: 1; }
-  .f-nxp .lines { grid-column: 1; grid-row: 1; }
+  .f-nxp { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 1.6rem; align-items: start; }
+  .f-nxp .art { grid-column: 5 / 13; grid-row: 1; width: auto; margin: 0; }
+  .f-nxp .nx--a { grid-column: 1 / 5; grid-row: 1; align-self: end; margin: 0 0 .4rem; rotate: -2.5deg; }
+  .f-nxp .nx--b { grid-column: 8 / 13; grid-row: 2; margin: 1.6rem 0 0; rotate: 1.5deg; }
+  .f-nxp .nx-also { grid-column: 1 / 8; grid-row: 2; align-self: end; margin: 0; }
+  .f-nxp .cores { grid-column: 4 / 10; grid-row: 3; width: auto; margin: 2.2rem 0 0; }
+  .f-nxp .nx--c { grid-column: 1 / 4; grid-row: 3; align-self: center; margin: 0; rotate: 2deg; }
+  .f-nxp .nx--d { grid-column: 10 / 13; grid-row: 3; align-self: end; margin: 0; rotate: -2.5deg; }
 }
 
 .f-crow { --bg: #fff; }
