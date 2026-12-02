@@ -217,7 +217,6 @@ svg .mid { text-anchor: middle; }
 .f-zephyr { --bg: #cfcfcf; background: var(--grain), var(--bg); }
 .f-zephyr .art { width: min(44rem, 100%); margin: 0 auto; }
 .f-zephyr .sub { margin-left: 9%; rotate: 1.3deg; }
-.is-lifted .embargo-tape { display: none; }
 
 .outro { --bg: #000; color: #fff; padding-bottom: 6rem; }
 .outro { display: flex; flex-wrap: wrap; align-items: center; gap: 2.5rem clamp(2rem, 6vw, 6rem); }

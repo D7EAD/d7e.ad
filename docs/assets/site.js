@@ -51,14 +51,4 @@
       el.replaceChildren(player);
     });
   });
-
-  document.querySelectorAll('[data-embargo]').forEach((el) => {
-    const [y, m, d] = el.dataset.embargo.split('-').map(Number);
-    if (Date.now() < Date.UTC(y, m - 1, d + 1)) return;
-    el.classList.add('is-lifted');
-    const text = el.querySelector('[data-embargo-text]');
-    if (text) text.textContent = ` embargo was due to end ${el.dataset.embargo}. check the repo.`;
-    const art = el.querySelector('svg[role="img"]');
-    if (art) art.setAttribute('aria-label', 'zephyr kite logo, tape off');
-  });
 })();
