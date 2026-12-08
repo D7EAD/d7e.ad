@@ -152,6 +152,9 @@ svg .mid { text-anchor: middle; }
 .rs__cves li + li { max-width: calc(100% - 3.4rem); margin: .8rem 0 0 3.4rem; rotate: 2deg; }
 .rs__cves li + li + li { max-width: calc(100% - .9rem); margin-left: .9rem; rotate: -1.2deg; }
 .rs__cves .dymo { margin-right: .35rem; }
+.rs__unveil { display: flex; align-items: flex-end; width: min(26rem, 100%); margin: 1.8rem 0 0 -.5rem; }
+.rs__bust { position: relative; z-index: 1; width: 34%; height: auto; rotate: -5deg; }
+.rs__look { width: 64%; height: auto; margin: 0 0 -.4rem -5%; rotate: 3deg; }
 .f-redstar :focus-visible { outline-color: #fff; }
 .rs__pic { position: relative; width: 110%; margin: 1.5rem 0 0 -10%; }
 .rs__statue { position: relative; z-index: 1; display: block; width: 100%; height: auto; }
@@ -161,7 +164,9 @@ svg .mid { text-anchor: middle; }
 @media (min-width: 761px) {
   .f-redstar { display: grid; grid-template-columns: minmax(0, 37fr) minmax(0, 63fr); align-items: end; padding: 3.6rem 0 0 4%; }
   .rs__txt { align-self: start; padding: 0 0 6rem; }
+  section.f-redstar .rs__txt { padding-bottom: 1.1rem; }
   .f-redstar .rs__nocve { left: -24%; bottom: 7%; }
+  section.f-redstar .rs__nocve { left: -18%; }
   .rs__pic { width: 100%; margin: 0; }
   .f-redstar .seal { left: 2%; top: 1%; width: 17%; }
   .rs__kim { width: 52%; }
