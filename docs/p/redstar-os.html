@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="../assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=2322515452">
+<link rel="stylesheet" href="../assets/site.css?v=cb2a28b000">
 <script src="../assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
@@ -35,12 +35,12 @@
       <span class="seal seal--dprk" role="img" aria-label="north korea's national emblem stuck over a burst of pink paint"><img src="../assets/seal-dprk.webp" width="420" height="501" alt=""><img class="seal__splat" src="../assets/splat.webp" width="900" height="921" alt=""></span>
       <img class="rs__statue" src="../assets/monument.webp" width="1200" height="949" alt="the mansudae monument in pyongyang: bronze workers and soldiers under a red flag, printed in dots and cut out">
       <img class="rs__kim" src="../assets/clown.webp" width="840" height="677" alt="kim jong un in clown paint, stuck on in front of the monument, squeezing a bike horn over his head">
-      <p class="rs__nocve">no CVEs, but who cares</p>
+      <p class="rs__nocve"><s>no</s> 3 CVEs now.<br>the first north korea ever got</p>
     </div>
   </header>
 
   <section class="fr p-tldr">
-    <p class="pen"><b>TL;DR</b> RedStar OS 3.0 is North Korea's surveillance operating system, shipped on government-issued machines to monitor citizens, and I sent Uncle Sam to shit on it. <strong>Three independently exploitable total compromise exploit chains</strong> give any unprivileged desktop user a persistent root shell with all surveillance permanently disabled.</p>
+    <p class="pen"><b>TL;DR</b> RedStar OS 3.0 is North Korea's surveillance operating system, shipped on government-issued machines to monitor citizens, and I sent Uncle Sam to shit on it. <strong>Three independently exploitable total compromise exploit chains</strong> give any unprivileged desktop user a persistent root shell with all surveillance permanently disabled. They are now CVE-2026-145822, 145823 and 145824: <strong>the first CVEs ever assigned to North Korean software.</strong></p>
     <div class="p-spec">
       <p>REDSTAR OS 3.0</p>
       <p class="rule"></p>
@@ -48,6 +48,7 @@
         <li><span>KERNEL</span><span>2.6.38.8-24 i386</span></li>
         <li class="stack"><span>BUG CLASS</span><span>Command injection, unauthenticated IPC, direct root execv</span></li>
         <li><span>FOUND BY</span><span>dread</span></li>
+        <li class="stack"><span>CVE</span><span>2026-145822, 2026-145823, 2026-145824</span></li>
       </ul>
       <p class="rule"></p>
       <p>CHAINS 3</p>
@@ -95,7 +96,7 @@
 <section class="fr p-sec c-pink">
 <p class="p-tally" aria-hidden="true">1 command</p>
 <div class="p-col p-col--a">
-<h2 id="chain1"><s>CVE-2026-XXXX:</s> imagemount: Two Commands to Root</h2>
+<h2 id="chain1"><a class="p-cve" href="https://github.com/D7EAD/CVE-2026-145822">CVE-2026-145822:</a> imagemount: Two Commands to Root</h2>
 <h3>The Components</h3>
 <p><code>/usr/bin/imagemount</code> parses command-line arguments into a 520-byte IPC buffer containing the operation, filename, and directory, then sends it to <code>securityd</code>. The authorization framework looks up <code>redstar.app.imagemount</code> in <code>/etc/authorization</code> and loads <code>libImgSecurity.so</code> as a plugin.</p>
 <h3>The Buffer</h3>
@@ -145,7 +146,7 @@
 <section class="fr p-sec c-lilac">
 <img class="p-honk" src="../assets/clown.webp" width="840" height="677" alt="" loading="lazy" decoding="async">
 <div class="p-col p-col--d">
-<h2 id="chain2"><s>CVE-2026-XXXX:</s> duid: Root via Shared Memory</h2>
+<h2 id="chain2"><a class="p-cve" href="https://github.com/D7EAD/CVE-2026-145823">CVE-2026-145823:</a> duid: Root via Shared Memory</h2>
 <h3>The Architecture</h3>
 <p>RedStar ships a root daemon called <code>duid</code> that manages disk image operations. Starts at boot via <code>/etc/rc.d/init.d/duid.init</code>, runs as root, never drops privileges, and talks to its GUI frontend through SystemV shared memory created with permissions <strong>0666</strong>. Any process on the system can attach and shove commands into it. The DPRK developers literally gave every user on the box a direct line to a root daemon's command queue.</p>
 <figure class="code">
@@ -190,7 +191,7 @@
 <section class="fr p-sec c-lemon">
 <span class="seal p-stamp" aria-hidden="true"><img src="../assets/seal-dprk.webp" width="420" height="501" alt="" loading="lazy" decoding="async"><img class="seal__splat" src="../assets/splat.webp" width="900" height="921" alt="" loading="lazy" decoding="async"></span>
 <div class="p-col p-col--b">
-<h2 id="chain3"><s>CVE-2026-XXXX:</s> securityd: Root via Authorization Socket</h2>
+<h2 id="chain3"><a class="p-cve" href="https://github.com/D7EAD/CVE-2026-145824">CVE-2026-145824:</a> securityd: Root via Authorization Socket</h2>
 <h3>The Architecture</h3>
 <p><code>securityd</code> is forked from Apple's macOS Authorization Services framework. The DPRK stole Apple's code, ripped out the security checks, and left a root daemon that creates a Unix domain socket at <code>/var/run/smctl/socket</code> with <code>chmod(path, 0x1B6)</code> = <strong>0666</strong> and accepts connections from literally anyone on the system. The <code>ExecuteWithPrivileges</code> handler, command 0x200, parses a binary TLV message for an executable path, <code>fork()</code>'s, and calls <code>execv()</code> on that path as root. No auth.</p>
 <figure class="code">
