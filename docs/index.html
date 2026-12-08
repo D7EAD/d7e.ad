@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=a190f89bce">
+<link rel="stylesheet" href="assets/site.css?v=50366e85a9">
 <script src="assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
@@ -490,6 +490,37 @@
       <p class="pen"><a href="https://github.com/D7EAD/CVE-2026-145801">CVE-2026-145801</a> mux: wait for a write in flight, close the channel. integer underflow, up to 64 KB of heap comes back. both fixed in 3.0.5</p>
     </section>
   </div>
+
+  <section class="fr f-rnp">
+    <h2 class="sr">RNP</h2>
+    <div class="art"><svg class="drawing" viewBox="0 0 1500 721" role="img" aria-label="a man in a navy shirt, cropped at the chin, leans into a fire hose labelled OpenSSL 1.1.1. it was asked for RAND_bytes(-2). the water fills half the picture and is washing away a small yellow box marked 36 bytes. the rnp logo is above it">
+        <image href="assets/rnp-hose.webp" width="1500" height="721"/>
+        <g transform="rotate(-9 150 190)">
+          <rect fill="#151515" x="118" y="158" width="292" height="66" rx="3"/>
+          <text class="hand wh" x="136" y="208" font-size="56">OpenSSL 1.1.1</text>
+        </g>
+        <g transform="translate(600 26)">
+          <g transform="scale(.56)">
+            <g class="mk" fill="#fff" stroke="#fff" stroke-width="15"><path d="M95.79,83.73a95.44,95.44,0,0,1,31.82-71.27,83.73,83.73,0,1,0,0,142.54A95.44,95.44,0,0,1,95.79,83.73Z"/><path d="M179.46,83.73A95.44,95.44,0,0,1,147.6,155a83.73,83.73,0,1,0,0-142.54A95.44,95.44,0,0,1,179.46,83.73Z"/></g>
+            <path fill="#ffdc4a" d="M95.79,83.73a95.44,95.44,0,0,1,31.82-71.27,83.73,83.73,0,1,0,0,142.54A95.44,95.44,0,0,1,95.79,83.73Z"/><path fill="#1a7bec" d="M179.46,83.73A95.44,95.44,0,0,1,147.6,155a83.73,83.73,0,1,0,0-142.54A95.44,95.44,0,0,1,179.46,83.73Z"/><path fill="#00dfb7" d="M167.49,83.73a83.57,83.57,0,0,0-29.87-64,83.59,83.59,0,0,0,0,128.09A83.57,83.57,0,0,0,167.49,83.73Z"/>
+          </g>
+          <text class="go wh" x="170" y="92" font-size="128">rnp</text>
+        </g>
+        <g class="mk">
+          <text class="hand wh" x="566" y="262" font-size="86" transform="rotate(-5 566 262)">RAND_bytes(<tspan class="yl">−2</tspan>)</text>
+          <path class="whs" stroke-width="6" d="M700,288 Q742,330 742,398 M742,398 l-20,-22 M742,398 l14,-26"/>
+        </g>
+        <g transform="rotate(17 900 476)">
+          <path class="bks mk" stroke-width="5" d="M778,452 H800 M768,478 H798 M780,504 H800"/>
+          <rect class="yl" stroke="#000" stroke-width="6" x="812" y="436" width="196" height="80" rx="4"/>
+          <text class="sc" x="830" y="494" font-size="56">36 bytes</text>
+        </g>
+      </svg></div>
+    <div class="rnp__txt">
+      <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-145535">CVE-2026-145535</a> encrypt to a key whose ElGamal prime is too short and rnp asks OpenSSL for −2 random bytes. 1.1.1 reads that as huge and sends 64 KiB at a time into a 36-byte buffer.</p>
+      <p class="pen">heap overflow in the OpenPGP library Thunderbird uses, on its OpenSSL backend. 0.18.0 and 0.18.1, fixed in 0.19.0</p>
+    </div>
+  </section>
 
   <div class="split s-new">
     <section class="fr inv f-fprime">
