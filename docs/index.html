@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=2322515452">
+<link rel="stylesheet" href="assets/site.css?v=cb2a28b000">
 <script src="assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
@@ -178,12 +178,17 @@
     <div class="rs__txt">
       <p class="num"><a href="p/redstar-os.html">exploiting the fuck out of North Korea's RedStar OS</a></p>
       <p class="typed">RedStar OS 3.0 has a shit ton of privesc issues, go check them out</p>
+      <ul class="rs__cves">
+        <li><a class="dymo dymo--red" href="https://github.com/D7EAD/CVE-2026-145822">CVE-2026-145822</a> imagemount</li>
+        <li><a class="dymo dymo--red" href="https://github.com/D7EAD/CVE-2026-145823">CVE-2026-145823</a> duid, over shared memory</li>
+        <li><a class="dymo dymo--red" href="https://github.com/D7EAD/CVE-2026-145824">CVE-2026-145824</a> securityd</li>
+      </ul>
     </div>
     <div class="rs__pic">
       <span class="seal seal--dprk" role="img" aria-label="north korea's national emblem stuck over a burst of pink paint"><img src="assets/seal-dprk.webp" width="420" height="501" alt="" loading="lazy" decoding="async"><img class="seal__splat" src="assets/splat.webp" width="900" height="921" alt="" loading="lazy" decoding="async"></span>
       <img class="rs__statue" src="assets/monument.webp" width="1200" height="949" alt="the mansudae monument in pyongyang: bronze workers and soldiers under a red flag, printed in dots and cut out" loading="lazy" decoding="async">
       <img class="rs__kim" src="assets/clown.webp" width="840" height="677" alt="kim jong un in clown paint, stuck on in front of the monument, squeezing a bike horn over his head" loading="lazy" decoding="async">
-      <p class="rs__nocve">no CVEs, but who cares</p>
+      <p class="rs__nocve"><s>no</s> 3 CVEs now.<br>the first north korea ever got</p>
     </div>
   </section>
 
@@ -203,7 +208,8 @@
       </svg></div>
     <p class="sub"><a href="https://github.com/D7EAD/CVE-2026-125394">CVE-2026-125394</a>: heap use-after-free. the brush cache keeps stale pointers and a malicious server gets the client to read freed memory. before 3.33.0</p>
     <p class="sub sub--y"><a href="https://github.com/D7EAD/CVE-2026-109255">CVE-2026-109255</a>: integer truncation in license_check_stream_length, heap overflow on 32-bit clients. 3.0.0 onward, fixed in 3.32.0</p>
-    <p class="pen">and two more. <span class="redact" role="img" aria-label="cve number blacked out"></span> <span class="redact" role="img" aria-label="cve number blacked out"></span> unreleased.</p>
+    <p class="sub sub--p"><a href="https://github.com/D7EAD/CVE-2026-146594">CVE-2026-146594</a>: about 30 KiB of low-bitrate MP3 over rdpsnd and LAME writes past the PCM buffer. heap overflow. 2.0.0 onward, fixed in 3.34.0</p>
+    <p class="scard"><a href="https://github.com/D7EAD/CVE-2026-146593">CVE-2026-146593</a> a smartcard TRANSMIT with a small cbRecvLength still gets the full answer length serialised. the client's heap goes back to the server. before 3.34.0</p>
   </section>
 
   <section class="fr inv f-vmware">
@@ -437,6 +443,47 @@
       </svg></div>
       <p class="pen">SNMP OID parser. multi-byte BER length, out-of-bounds read.</p>
       <p class="pen"><a href="https://github.com/D7EAD/CVE-2026-102718">CVE-2026-102718</a></p>
+    </section>
+  </div>
+
+  <div class="split s-io">
+    <section class="fr f-pappl">
+      <h2 class="sr">PAPPL</h2>
+      <div class="art"><svg class="drawing" viewBox="0 0 420 300" role="img" aria-label="the pappl icon, a printer. a strip of paper far too tall and narrow runs out of the top of it and off the page. next to it: divided by zero, SIGFPE">
+        <g transform="rotate(-5 120 180)">
+          <image href="assets/pappl.webp" x="10" y="74" width="220" height="220"/>
+          <path class="wh mk" stroke="#000" stroke-width="4" d="M72,116 L78,-190 L100,-190 L98,116 Z"/>
+          <path class="bks mk" stroke-width="2.5" d="M80,92 H92 M80,66 H93 M81,40 H93 M81,14 H94 M82,-12 H94 M82,-38 H95"/>
+        </g>
+        <g class="mk">
+          <text class="sc" x="128" y="34" font-size="34" transform="rotate(-4 128 34)">1 px wide. very tall</text>
+          <path class="bls" stroke-width="4" d="M124,42 Q110,52 100,66 M100,66 l2,-15 M100,66 l14,-5"/>
+          <text class="sc" x="252" y="168" font-size="92" transform="rotate(5 252 168)">÷0</text>
+          <text class="hand" fill="#d1001c" x="246" y="236" font-size="62" transform="rotate(-7 246 236)">SIGFPE</text>
+        </g>
+      </svg></div>
+      <p class="slip"><a href="https://github.com/D7EAD/CVE-2026-144437">CVE-2026-144437</a> a tiny image that swears it is very high resolution scales to zero wide. divide by zero. the printer app dies and takes every job with it.</p>
+      <p class="slip slip--b"><a href="https://github.com/D7EAD/CVE-2026-144438">CVE-2026-144438</a> a tall, narrow PNG with print-scaling=fill overflows the row maths. out-of-bounds heap read. both in papplJobFilterImage(), through 1.4.13</p>
+    </section>
+    <section class="fr inv f-gensio">
+      <h2 class="sr">gensio</h2>
+      <div class="art"><svg class="drawing" viewBox="0 0 440 324" role="img" aria-label="gensio, general stream i/o. three thin pipes join one fat pipe at a box marked mux. the bottom one has been cut mid-flow and drips 64 KB of heap">
+        <text class="go" x="4" y="94" font-size="116">gensio</text>
+        <text x="238" y="60" font-size="21" font-style="italic" fill="currentColor">general stream I/O</text>
+        <g class="mk">
+          <path class="bls" stroke-width="13" d="M6,152 H150 Q188,152 198,178 M6,198 H200 M6,244 H56 M106,244 H150 Q188,244 198,218"/>
+          <path class="bls" stroke-width="26" d="M262,198 H480"/>
+          <rect class="yl" stroke="#fff" stroke-width="5" x="198" y="160" width="68" height="76" rx="6"/>
+          <text class="hand" x="206" y="212" font-size="42">mux</text>
+          <path class="pks" stroke-width="7" d="M66,228 L96,260 M96,228 L66,260"/>
+          <path class="pk" d="M58,268 q-10,17 0,24 q10,-7 0,-24z M84,280 q-8,14 0,20 q8,-6 0,-20z M66,304 q-7,12 0,17 q7,-5 0,-17z"/>
+          <text class="sc" x="232" y="288" font-size="34" transform="rotate(-3 232 288)">closed mid-write</text>
+          <path class="whs" stroke-width="3.5" d="M226,276 Q164,284 112,256 M112,256 l16,1 M112,256 l8,13"/>
+          <text class="sc" x="100" y="318" font-size="32" transform="rotate(2 100 318)">64 KB of heap</text>
+        </g>
+      </svg></div>
+      <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-145800">CVE-2026-145800</a> msgdelim: a message 2 bytes longer than the read buffer gets written anyway, before the CRC is checked. heap overflow.</p>
+      <p class="pen"><a href="https://github.com/D7EAD/CVE-2026-145801">CVE-2026-145801</a> mux: wait for a write in flight, close the channel. integer underflow, up to 64 KB of heap comes back. both fixed in 3.0.5</p>
     </section>
   </div>
 
