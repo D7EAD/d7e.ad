@@ -320,6 +320,25 @@ svg .mid { text-anchor: middle; }
 .f-gensio .art { width: min(31rem, 100%); }
 .f-gensio .typed { max-width: 30rem; margin-top: 1.6rem; }
 .f-gensio .pen { max-width: 31rem; margin: 1.6rem 0 0 7%; rotate: -1.5deg; }
+.f-rnp { --bg: #d8112b; color: #fff; padding: 0 0 2.4rem; }
+.f-rnp .art { width: 132%; }
+.f-rnp svg .go { fill: #fff; }
+.rnp__txt { padding: 1.3rem clamp(1rem, 5vw, 4.5rem) 0; }
+.f-rnp .typed { max-width: 31rem; }
+.f-rnp .pen { max-width: 27rem; margin: 1.3rem 0 0 6%; rotate: -1.5deg; }
+.f-rnp :focus-visible { outline-color: #fff; }
+@media (min-width: 761px) {
+  .f-rnp .art { width: 100%; }
+  .rnp__txt { display: flex; align-items: flex-start; gap: 2.5rem; padding-top: 1.6rem; }
+  .f-rnp .pen { margin: .8rem 0 0; }
+}
+@media (min-width: 1200px) {
+  .f-rnp { padding: 0; color: #000; }
+  .rnp__txt { position: absolute; left: 71.5%; top: 33%; display: block; width: 26%; padding: 0; }
+  .f-rnp .typed { font-size: clamp(1.65rem, 2.2vw, 2.2rem); rotate: 1.5deg; }
+  .f-rnp .pen { margin: 1.1rem 0 0 .8rem; font-size: clamp(1.9rem, 2.55vw, 2.5rem); rotate: -2deg; }
+  .f-rnp :focus-visible { outline-color: #000; }
+}
 .s-new { --cols: 55fr 45fr; }
 .f-fprime { --bg: var(--blue); color: #fff; }
 .f-fprime .art { display: flex; align-items: center; gap: 1rem; }
