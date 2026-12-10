@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=73bdb18bca">
+<link rel="stylesheet" href="assets/site.css?v=a55551bc37">
 <script src="assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
@@ -525,26 +525,23 @@
   <div class="split s-air">
     <section class="fr f-air">
       <h2 class="sr">shairport-sync</h2>
-      <div class="art"><svg class="drawing" viewBox="0 0 1100 669" role="img" aria-label="the dog from the old his master's voice painting, labelled shairport-sync, listening to a gramophone. his master's is crossed out: anybody's voice. the gramophone is whoever's on port 7000">
-          <image href="assets/hmv.webp" width="1100" height="669"/>
+      <div class="art"><svg class="drawing" viewBox="20 -8 980 852" role="img" aria-label="a silver eighties boombox with a shairport-sync label stuck on it. no pairing, no password. its two big speakers have been crossed out like dead eyes and tape is pouring out of the cassette deck into a tangle on the floor">
+          <image href="assets/boombox.webp" x="-16" y="-16" width="1032" height="832"/>
           <g class="mk">
-            <text class="hand wh" x="26" y="62" font-size="72" transform="rotate(-3 26 62)">his master's</text>
-            <path class="pks" stroke-width="6" d="M14,50 Q160,30 336,38"/>
-            <text class="hand yl" x="10" y="168" font-size="128" transform="rotate(-5 10 168)">anybody's</text>
-            <text class="hand yl" x="34" y="268" font-size="128" transform="rotate(-3 34 268)">voice</text>
+            <path fill="none" stroke="#160b04" stroke-width="12" d="M430,338 C452,420 372,452 410,540 S500,600 468,672 C440,760 560,806 640,744 C700,696 600,652 562,702 C522,762 700,822 760,742 C800,690 700,662 690,712 C680,772 820,802 870,732 C900,682 800,652 790,702 C780,752 900,782 950,716 C985,668 900,640 880,668"/>
+            <path fill="none" stroke="#7a4b22" stroke-width="6" d="M430,338 C452,420 372,452 410,540 S500,600 468,672 C440,760 560,806 640,744 C700,696 600,652 562,702 C522,762 700,822 760,742 C800,690 700,662 690,712 C680,772 820,802 870,732 C900,682 800,652 790,702 C780,752 900,782 950,716 C985,668 900,640 880,668"/>
+            <path class="bks" stroke-width="32" d="M160,524 L296,656 M296,524 L160,656 M810,420 L906,540 M906,420 L810,540"/>
+            <path fill="none" stroke="#ffec00" stroke-width="18" d="M160,524 L296,656 M296,524 L160,656 M810,420 L906,540 M906,420 L810,540"/>
+            <text class="sc" x="34" y="60" font-size="70" transform="rotate(-2 34 60)">no pairing. no password.</text>
+            <text class="sc" x="452" y="836" font-size="56" transform="rotate(-2 452 836)">a core, spinning until restart</text>
           </g>
-          <g transform="rotate(11 930 360)">
-            <rect fill="#151515" x="792" y="326" width="286" height="62" rx="3"/>
-            <text class="hand wh" x="808" y="373" font-size="52">shairport-sync</text>
-          </g>
-          <g class="mk">
-            <text class="hand wh" x="430" y="578" font-size="54" transform="rotate(-4 430 578)">whoever's on</text>
-            <text class="hand wh" x="452" y="632" font-size="54" transform="rotate(-4 452 632)">port 7000</text>
-            <path class="whs" stroke-width="5" d="M424,566 Q384,560 356,530 M356,530 l6,24 M356,530 l24,4"/>
+          <g transform="rotate(-9 716 238)">
+            <rect fill="#151515" x="578" y="208" width="282" height="60" rx="3"/>
+            <text class="hand wh" x="594" y="254" font-size="52">shairport-sync</text>
           </g>
         </svg></div>
-      <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-149073">CVE-2026-149073</a> no pairing, no password: send the stream SETUP twice and hang up. the first receiver threads live on and keep reading the freed connection. use-after-free, and a CPU core spins until restart.</p>
-      <p class="pen"><a href="https://github.com/D7EAD/CVE-2026-149074">CVE-2026-149074</a> one GET /info with a qualifier that isn't a string and it calls free() on stack garbage. daemon dies. both AirPlay 2 builds, fixed in 5.8</p>
+      <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-149073">CVE-2026-149073</a> send the stream SETUP twice and hang up. the first receiver threads live on and keep reading the freed connection. use-after-free.</p>
+      <p class="pen"><a href="https://github.com/D7EAD/CVE-2026-149074">CVE-2026-149074</a> one GET /info with a qualifier that isn't a string and it calls free() on stack garbage. dead. both AirPlay 2 builds, fixed in 5.8</p>
     </section>
     <section class="fr f-trans">
       <h2 class="sr">Transmission</h2>
