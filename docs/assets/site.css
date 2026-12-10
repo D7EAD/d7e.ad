@@ -339,6 +339,16 @@ svg .mid { text-anchor: middle; }
   .f-rnp .pen { margin: 1.1rem 0 0 .8rem; font-size: clamp(1.9rem, 2.55vw, 2.5rem); rotate: -2deg; }
   .f-rnp :focus-visible { outline-color: #000; }
 }
+.s-air { --cols: 57fr 43fr; }
+.f-air { --bg: #0b5d3b; color: #fff; }
+.f-air .art { width: min(41rem, 100%); }
+.f-air .typed { max-width: 35rem; margin-top: 1.6rem; }
+.f-air .pen { max-width: 32rem; margin: 1.5rem 0 0 13%; rotate: -1.5deg; }
+.f-air :focus-visible { outline-color: #fff; }
+.f-trans { --bg: var(--yellow); }
+.f-trans .art { width: min(36rem, 100%); }
+.f-trans .typed { max-width: 28rem; margin: 2.2rem 0 0 5%; font-size: 2rem; rotate: 1deg; }
+.f-trans .pen { margin: 1.5rem 0 0; font-size: 2.5rem; text-align: right; rotate: -3deg; }
 .s-new { --cols: 55fr 45fr; }
 .f-fprime { --bg: var(--blue); color: #fff; }
 .f-fprime .art { display: flex; align-items: center; gap: 1rem; }
@@ -382,6 +392,8 @@ svg .mid { text-anchor: middle; }
   .f-mysql .redact { width: 6.4em; }
   .f-pappl { padding: 2rem 1.6rem 3rem 2.6rem; }
   .f-gensio { padding: 3rem 2rem 3.2rem 3.2rem; }
+  .f-air { padding: 2.4rem 1.8rem 3rem 2.4rem; }
+  .f-trans { padding: 2.6rem 2.2rem 3rem 2.4rem; }
   .f-fprime { padding: 3.4rem 1.5rem 2.6rem 6%; }
   .f-php { padding: 5.5rem 2rem 2rem 3.2rem; }
 }
