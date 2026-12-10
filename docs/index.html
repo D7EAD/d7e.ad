@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=50366e85a9">
+<link rel="stylesheet" href="assets/site.css?v=73bdb18bca">
 <script src="assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
@@ -521,6 +521,49 @@
       <p class="pen">heap overflow in the OpenPGP library Thunderbird uses, on its OpenSSL backend. 0.18.0 and 0.18.1, fixed in 0.19.0</p>
     </div>
   </section>
+
+  <div class="split s-air">
+    <section class="fr f-air">
+      <h2 class="sr">shairport-sync</h2>
+      <div class="art"><svg class="drawing" viewBox="0 0 1100 669" role="img" aria-label="the dog from the old his master's voice painting, labelled shairport-sync, listening to a gramophone. his master's is crossed out: anybody's voice. the gramophone is whoever's on port 7000">
+          <image href="assets/hmv.webp" width="1100" height="669"/>
+          <g class="mk">
+            <text class="hand wh" x="26" y="62" font-size="72" transform="rotate(-3 26 62)">his master's</text>
+            <path class="pks" stroke-width="6" d="M14,50 Q160,30 336,38"/>
+            <text class="hand yl" x="10" y="168" font-size="128" transform="rotate(-5 10 168)">anybody's</text>
+            <text class="hand yl" x="34" y="268" font-size="128" transform="rotate(-3 34 268)">voice</text>
+          </g>
+          <g transform="rotate(11 930 360)">
+            <rect fill="#151515" x="792" y="326" width="286" height="62" rx="3"/>
+            <text class="hand wh" x="808" y="373" font-size="52">shairport-sync</text>
+          </g>
+          <g class="mk">
+            <text class="hand wh" x="430" y="578" font-size="54" transform="rotate(-4 430 578)">whoever's on</text>
+            <text class="hand wh" x="452" y="632" font-size="54" transform="rotate(-4 452 632)">port 7000</text>
+            <path class="whs" stroke-width="5" d="M424,566 Q384,560 356,530 M356,530 l6,24 M356,530 l24,4"/>
+          </g>
+        </svg></div>
+      <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-149073">CVE-2026-149073</a> no pairing, no password: send the stream SETUP twice and hang up. the first receiver threads live on and keep reading the freed connection. use-after-free, and a CPU core spins until restart.</p>
+      <p class="pen"><a href="https://github.com/D7EAD/CVE-2026-149074">CVE-2026-149074</a> one GET /info with a qualifier that isn't a string and it calls free() on stack garbage. daemon dies. both AirPlay 2 builds, fixed in 5.8</p>
+    </section>
+    <section class="fr f-trans">
+      <h2 class="sr">Transmission</h2>
+      <div class="art"><svg class="drawing" viewBox="0 0 480 332" role="img" aria-label="Transmission and its icon, a gear stick. next to it a shift pattern: 1 to 5 and R, plus a pink line that leaves the gate and runs off the page, to a piece that doesn't exist">
+          <text class="go" x="4" y="62" font-size="78">Transmission</text>
+          <image href="assets/transmission.webp" x="2" y="88" width="200" height="206" transform="rotate(-7 102 188)"/>
+          <g class="mk">
+            <path class="bks" stroke-width="10" d="M264,108 V238 M332,108 V238 M400,108 V238 M264,173 H400"/>
+            <path class="pks" stroke-width="10" d="M400,173 C430,174 438,150 468,156 S520,138 600,120"/>
+            <text class="sc mid" x="264" y="98" font-size="38">1</text><text class="sc mid" x="332" y="98" font-size="38">3</text><text class="sc mid" x="400" y="98" font-size="38">5</text>
+            <text class="sc mid" x="264" y="274" font-size="38">2</text><text class="sc mid" x="332" y="274" font-size="38">4</text><text class="sc mid" x="400" y="274" font-size="38">R</text>
+            <text class="sc" x="178" y="322" font-size="33" transform="rotate(-2 178 322)">a piece that doesn't exist</text>
+            <path class="bks" stroke-width="4" d="M446,296 Q468,246 448,176 M448,176 l-10,18 M448,176 l17,12"/>
+          </g>
+        </svg></div>
+      <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-149681">CVE-2026-149681</a> a peer sends a PIECE message for an index or offset the torrent doesn't have, or a web seed answers with more than it was asked for. nothing checks. out-of-bounds read: crash, or all your memory.</p>
+      <p class="pen">3.00 and 4.0.0 on. fixed in 4.1.5</p>
+    </section>
+  </div>
 
   <div class="split s-new">
     <section class="fr inv f-fprime">
