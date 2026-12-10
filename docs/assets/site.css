@@ -340,11 +340,10 @@ svg .mid { text-anchor: middle; }
   .f-rnp :focus-visible { outline-color: #000; }
 }
 .s-air { --cols: 57fr 43fr; }
-.f-air { --bg: #0b5d3b; color: #fff; }
-.f-air .art { width: min(41rem, 100%); }
+.f-air { --bg: var(--pink); }
+.f-air .art { width: min(40rem, 100%); }
 .f-air .typed { max-width: 35rem; margin-top: 1.6rem; }
 .f-air .pen { max-width: 32rem; margin: 1.5rem 0 0 13%; rotate: -1.5deg; }
-.f-air :focus-visible { outline-color: #fff; }
 .f-trans { --bg: var(--yellow); }
 .f-trans .art { width: min(36rem, 100%); }
 .f-trans .typed { max-width: 28rem; margin: 2.2rem 0 0 5%; font-size: 2rem; rotate: 1deg; }
