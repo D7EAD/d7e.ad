@@ -95,6 +95,7 @@ svg .mid { text-anchor: middle; }
 .tag svg { display: block; width: 100%; height: auto; overflow: visible; }
 .intro__txt { margin: 2rem 0 0 6%; max-width: 27rem; font: 400 2rem/1.05 var(--pen); }
 .intro__txt a { display: inline-block; margin-top: .6rem; font: 400 2.3rem/1 var(--pen); color: var(--cyan); }
+.intro__txt .intro__stat { margin-top: 1.1rem; font-size: 1.7rem; }
 
 .cam { position: relative; margin: 0; }
 .cam__pic { position: relative; aspect-ratio: 1; overflow: hidden; background: var(--pink); outline: 3px solid #fff; outline-offset: -3px; }
