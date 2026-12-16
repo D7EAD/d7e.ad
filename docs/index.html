@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=b5215bda01">
+<link rel="stylesheet" href="assets/site.css?v=e03b275920">
 <script src="assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
@@ -560,6 +560,75 @@
       <p class="pen">3.00 and 4.0.0 on. fixed in 4.1.5</p>
     </section>
   </div>
+
+  <div class="split s-hello">
+    <section class="fr inv f-hello">
+      <h2 class="sr">libnetconf2</h2>
+      <div class="art"><svg class="drawing" viewBox="0 0 700 524" role="img" aria-label="libnetconf2. two red hello my name is stickers. the big one is filled in with yang-library in marker, the small one says notifications, crossed out. nobody checks">
+          <text class="go" x="10" y="108" font-size="92">libnetconf2</text>
+          <g transform="rotate(9 534 94)"><rect x="371" y="-13" width="326" height="214" rx="29" fill="#fff" stroke="#111" stroke-width="3"/><rect x="378" y="-6" width="312" height="200" rx="22" fill="#e3122b"/><text class="shf mid" fill="#fff" x="534" y="54" font-size="68" letter-spacing="2.4">HELLO</text><text class="shf mid" fill="#fff" x="534" y="82" font-size="26" letter-spacing="2.4">my name is</text><rect x="390" y="94" width="287" height="84" rx="12" fill="#fff"/><text class="hand mid" fill="#111" x="534" y="154" font-size="62">notifications</text><path class="pks mk" stroke-width="5" d="M408,150 Q530,134 664,154"/></g>
+          <g transform="rotate(-6 276 354)"><rect x="9" y="197" width="534" height="314" rx="40" fill="#fff" stroke="#111" stroke-width="3"/><rect x="16" y="204" width="520" height="300" rx="33" fill="#e3122b"/><text class="shf mid" fill="#fff" x="276" y="294" font-size="102" letter-spacing="3.6">HELLO</text><text class="shf mid" fill="#fff" x="276" y="336" font-size="39" letter-spacing="3.6">my name is</text><rect x="37" y="354" width="478" height="126" rx="18" fill="#fff"/><text class="hand mid" fill="#111" x="276" y="444" font-size="96">&lt;yang-library&gt;</text></g>
+          <g class="mk">
+            <text class="hand wh" x="566" y="330" font-size="50" transform="rotate(6 566 330)">nobody</text>
+            <text class="hand wh" x="572" y="378" font-size="50" transform="rotate(6 572 378)">checks</text>
+            <path class="whs" stroke-width="4" d="M604,396 Q600,446 548,452 M548,452 l18,-14 M548,452 l17,13"/>
+          </g>
+        </svg></div>
+      <p class="typed"><a class="dymo dymo--red" href="https://github.com/D7EAD/CVE-2026-150137">CVE-2026-150137</a> the first message is meant to be a &lt;hello&gt;. it never checks. send &lt;yang-library&gt; instead and it reads past the allocation. a logged-in client crashes the server; a server crashes its clients.</p>
+      <p class="pen"><a href="https://github.com/D7EAD/CVE-2026-150136">CVE-2026-150136</a> a server says it does notifications, then leaves the modules out. the client frees two pointers nobody set. both fixed in 4.7.6</p>
+    </section>
+    <section class="fr f-diam">
+      <h2 class="sr">freeDiameter</h2>
+      <div class="art"><svg class="drawing" viewBox="0 0 1000 1070" role="img" aria-label="freeDiameter. a pepperoni pizza on a gingham tablecloth with its diameter and radius marked. the diameter line does not stop at the crust: it carries on off the page, plus 368 bytes of stack">
+          <image href="assets/pizza.webp" x="44" y="150" width="900" height="900"/>
+          <g transform="rotate(-3 290 70)">
+            <rect fill="#111" x="16" y="12" width="566" height="116" rx="4"/>
+            <text class="shf" fill="#fff" x="34" y="106" font-size="112">freeDiameter</text>
+          </g>
+          <g class="mk">
+            <path class="bks" stroke-width="22" d="M69,706 L919,494 M60,672 L78,742 M910,460 L928,530 M494,600 L712,978"/>
+            <path class="whs" stroke-width="12" d="M69,706 L919,494 M60,672 L78,742 M910,460 L928,530"/>
+            <path fill="none" stroke="#ffec00" stroke-width="12" d="M494,600 L712,978"/>
+            <path class="bks" stroke-width="20" stroke-dasharray="2 34" d="M950,486 L1140,438"/>
+            <path class="pks" stroke-width="12" stroke-dasharray="2 34" d="M950,486 L1140,438"/>
+          </g>
+          <g transform="rotate(-14 300 610)"><rect fill="#151515" x="186" y="584" width="230" height="62" rx="3"/><text class="hand wh" x="202" y="632" font-size="56">Diameter</text></g>
+          <g transform="rotate(7 700 770)"><rect fill="#151515" x="636" y="742" width="178" height="62" rx="3"/><text class="hand wh" x="652" y="790" font-size="56">RADIUS</text></g>
+          <g transform="rotate(-14 770 380)"><rect class="pk" x="560" y="352" width="424" height="62" rx="3"/><text class="hand" fill="#000" x="576" y="400" font-size="56">+368 bytes of stack</text></g>
+        </svg></div>
+      <p class="slip"><a href="https://github.com/D7EAD/CVE-2026-150359">CVE-2026-150359</a> the RADIUS gateway formats Error-Reporting-Host with %*s. that's a minimum width, not a limit. then it copies out as many bytes as it wanted to print.</p>
+      <p class="slip slip--b">600 bytes in: 368 bytes of stack back to the RADIUS client. 20000 in: SIGSEGV. fixed in 2.0.1</p>
+    </section>
+  </div>
+
+  <section class="fr f-nvim">
+    <h2 class="sr">Neovim</h2>
+    <div class="art"><svg class="drawing" viewBox="0 0 1600 760" role="img" aria-label="neovim. a 1980s terminal with a red, yellow, green and blue keyboard and a neovim sticker on its side. a tag on it says one cell = 32 bytes. a row of A's comes out of that cell, off the screen and across the picture, getting bigger until it runs off the page. a label reads stack smashing detected">
+        <image href="assets/term.webp" x="780" y="84" width="860" height="691"/>
+        <g transform="translate(1418 250) skewY(-14) scale(.25)">
+          <path fill="#fff" stroke="#111" stroke-width="84" stroke-linejoin="round" d="M0,155.4 L26.2,129 L155,321 V727 L0,572.2 Z M598.9,156.9 L442,-1 V403.3 L573.3,601 L600,572 Z M155,0 L558,615.2 L445.2,728 L42,114.2 Z"/>
+          <path fill="#fff" stroke="#fff" stroke-width="60" stroke-linejoin="round" d="M0,155.4 L26.2,129 L155,321 V727 L0,572.2 Z M598.9,156.9 L442,-1 V403.3 L573.3,601 L600,572 Z M155,0 L558,615.2 L445.2,728 L42,114.2 Z"/>
+          <path fill="#3c92d2" d="M0,155.4 L26.2,129 L155,321 V727 L0,572.2 Z"/><path fill="#57a143" d="M598.9,156.9 L442,-1 V403.3 L573.3,601 L600,572 Z"/><path fill="#57a143" d="M155,0 L558,615.2 L445.2,728 L42,114.2 Z"/>
+        </g>
+        <rect fill="none" stroke="#ffec00" stroke-width="5" x="1214" y="300" width="26" height="40" transform="rotate(11 1222 322)"/>
+        <text class="shf mid" fill="#7dff8f" x="1214" y="339" font-size="40" transform="rotate(-10 1214 320)">A</text><text class="shf mid" fill="#7dff8f" x="1196" y="339" font-size="50" transform="rotate(-8 1196 316)">A</text><text class="shf mid" fill="#7dff8f" x="1174" y="339" font-size="62" transform="rotate(-12 1174 310)">A</text><text class="shf mid" fill="#7dff8f" x="1147" y="340" font-size="76" transform="rotate(-8 1147 304)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round" paint-order="stroke" x="1113" y="340" font-size="95" transform="rotate(-13 1113 296)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="8" stroke-linejoin="round" paint-order="stroke" x="1071" y="341" font-size="117" transform="rotate(-5 1071 286)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="10" stroke-linejoin="round" paint-order="stroke" x="1019" y="341" font-size="145" transform="rotate(-10 1019 273)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="13" stroke-linejoin="round" paint-order="stroke" x="955" y="345" font-size="180" transform="rotate(-2 955 260)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="16" stroke-linejoin="round" paint-order="stroke" x="875" y="368" font-size="224" transform="rotate(-9 875 263)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="19" stroke-linejoin="round" paint-order="stroke" x="776" y="400" font-size="277" transform="rotate(-3 776 270)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="24" stroke-linejoin="round" paint-order="stroke" x="653" y="442" font-size="344" transform="rotate(-9 653 280)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="30" stroke-linejoin="round" paint-order="stroke" x="500" y="497" font-size="426" transform="rotate(1 500 297)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="37" stroke-linejoin="round" paint-order="stroke" x="311" y="570" font-size="529" transform="rotate(-2 311 321)">A</text><text class="shf mid" fill="#fff" stroke="#000" stroke-width="46" stroke-linejoin="round" paint-order="stroke" x="77" y="665" font-size="655" transform="rotate(4 77 357)">A</text>
+        <g class="mk"><path class="bks" stroke-width="13" d="M1196,150 Q1176,226 1222,292"/><path fill="none" stroke="#ffec00" stroke-width="6" d="M1196,150 Q1176,226 1222,292"/></g>
+        <g transform="rotate(5 1290 98)">
+          <rect class="yl" stroke="#000" stroke-width="6" x="1112" y="62" width="424" height="72" rx="4"/>
+          <text class="sc" x="1128" y="116" font-size="56">one cell = 32 bytes</text>
+        </g>
+        <g transform="rotate(-5 760 470)">
+          <rect fill="#0b0b0b" x="566" y="404" width="398" height="124" rx="3"/>
+          <text class="hand" fill="#7dff8f" x="584" y="454" font-size="56">*** stack smashing</text>
+          <text class="hand" fill="#7dff8f" x="584" y="510" font-size="56">detected ***</text>
+        </g>
+        <text class="go" x="676" y="748" font-size="150">neovim</text>
+      </svg></div>
+    <div class="nv__txt">
+      <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-152809">CVE-2026-152809</a> attach the TUI to a remote server and it prints whatever cells that server sends. each one is copied into 32 bytes of stack. the only length check is an assert, and release builds compile it out.</p>
+      <p class="pen">one redraw with a 200-byte cell and the return address is AAAAAAAA. 0.10.0 on, fixed in 0.13.0</p>
+    </div>
+  </section>
 
   <div class="split s-new">
     <section class="fr inv f-fprime">
