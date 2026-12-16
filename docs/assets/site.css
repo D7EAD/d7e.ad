@@ -355,6 +355,27 @@ svg .mid { text-anchor: middle; }
 .f-trans .art { width: min(36rem, 100%); }
 .f-trans .typed { max-width: 28rem; margin: 2.2rem 0 0 5%; font-size: 2rem; rotate: 1deg; }
 .f-trans .pen { margin: 1.5rem 0 0; font-size: 2.5rem; text-align: right; rotate: -3deg; }
+.s-hello { --cols: 55fr 45fr; }
+.f-hello { --bg: #000; }
+.f-hello .art { width: min(41rem, 100%); }
+.f-hello .typed { max-width: 34rem; margin-top: 1.7rem; }
+.f-hello .pen { max-width: 31rem; margin: 1.5rem 0 0 10%; rotate: -1.5deg; }
+.f-diam { --bg: #fff; background: linear-gradient(90deg, rgba(216, 17, 43, .5) 50%, transparent 0) 0 0 / 4.4rem 4.4rem, linear-gradient(rgba(216, 17, 43, .5) 50%, transparent 0) 0 0 / 4.4rem 4.4rem, #fff; }
+.f-diam .art { width: min(33rem, 100%); margin: 0 auto; }
+.f-diam .slip { max-width: 27rem; margin-top: 1.4rem; }
+.f-diam .slip--b { margin: .7rem 0 0 auto; background: #fffbe0; rotate: 2.5deg; }
+.f-diam :focus-visible { outline-color: var(--blue); }
+.f-nvim { --bg: #57a143; padding: 0 0 2.4rem; }
+.f-nvim .art { width: 150%; margin-left: -50%; }
+.nv__txt { padding: 1.3rem clamp(1rem, 5vw, 4.5rem) 0; }
+.f-nvim .typed { max-width: 34rem; }
+.f-nvim .pen { max-width: 27rem; margin: 1.3rem 0 0 8%; rotate: -1.5deg; }
+.f-nvim :focus-visible { outline-color: #000; }
+@media (min-width: 761px) {
+  .f-nvim .art { width: 100%; margin-left: 0; }
+  .nv__txt { display: flex; align-items: flex-start; gap: 3rem; padding-top: 1.5rem; }
+  .f-nvim .pen { margin: .7rem 0 0; rotate: 2deg; }
+}
 .s-new { --cols: 55fr 45fr; }
 .f-fprime { --bg: var(--blue); color: #fff; }
 .f-fprime .art { display: flex; align-items: center; gap: 1rem; }
@@ -398,6 +419,8 @@ svg .mid { text-anchor: middle; }
   .f-mysql .redact { width: 6.4em; }
   .f-pappl { padding: 2rem 1.6rem 3rem 2.6rem; }
   .f-gensio { padding: 3rem 2rem 3.2rem 3.2rem; }
+  .f-hello { padding: 2.4rem 1.8rem 3rem 2.4rem; }
+  .f-diam { padding: 2rem 2rem 2.8rem; }
   .f-air { padding: 2.4rem 1.8rem 3rem 2.4rem; }
   .f-trans { padding: 2.6rem 2.2rem 3rem 2.4rem; }
   .f-fprime { padding: 3.4rem 1.5rem 2.6rem 6%; }
