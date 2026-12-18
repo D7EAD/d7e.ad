@@ -383,6 +383,20 @@ svg .mid { text-anchor: middle; }
   .nv__txt { display: flex; align-items: flex-start; gap: 3rem; padding-top: 1.5rem; }
   .f-nvim .pen { margin: .7rem 0 0; rotate: 2deg; }
 }
+.f-heim { --bg: var(--cyan); padding: 2.2rem 0 0; }
+.hd__txt { padding: 0 clamp(1rem, 5vw, 4.5rem) 1.2rem; }
+.hd__word { display: block; width: min(15rem, 62%); height: auto; overflow: visible; }
+.f-heim .typed { max-width: 35rem; margin-top: .9rem; }
+.f-heim .pen { max-width: 27rem; margin: 1.2rem 0 0 9%; rotate: -1.5deg; }
+.f-heim .art { margin-top: 0; }
+.f-heim :focus-visible { outline-color: #000; }
+@media (min-width: 761px) {
+  .f-heim { padding-top: 2.8rem; }
+  .hd__txt { display: grid; grid-template-columns: auto minmax(0, 35rem) minmax(0, 25rem); gap: 0 clamp(1.6rem, 3vw, 3rem); align-items: start; padding-bottom: .6rem; }
+  .hd__word { width: clamp(11rem, 19vw, 20rem); rotate: -3deg; }
+  .f-heim .typed { margin-top: .3rem; }
+  .f-heim .pen { margin: 1.1rem 0 0; rotate: 2deg; }
+}
 .s-new { --cols: 55fr 45fr; }
 .f-fprime { --bg: var(--blue); color: #fff; }
 .f-fprime .art { display: flex; align-items: center; gap: 1rem; }
