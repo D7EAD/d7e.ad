@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=c38ec6c84d">
+<link rel="stylesheet" href="assets/site.css?v=e8aa776ddb">
 <script src="assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
@@ -630,6 +630,30 @@
       <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-152809">CVE-2026-152809</a> attach the TUI to a remote server and it prints whatever cells that server sends. each one is copied into 32 bytes of stack. the only length check is an assert, and release builds compile it out.</p>
       <p class="pen">one redraw with a 200-byte cell and the return address is AAAAAAAA. 0.10.0 on, fixed in 0.13.0</p>
     </div>
+  </section>
+
+  <section class="fr f-heim">
+    <h2 class="sr">Heimdal</h2>
+    <div class="hd__txt">
+      <svg class="hd__word" viewBox="0 0 352 118" aria-hidden="true" focusable="false"><text class="go" x="0" y="108" font-size="132">Heimdal</text></svg>
+      <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-154253">CVE-2026-154253</a> fill a certificate name with roman numeral eights. each is one character going in and VIII coming out, and the scratch buffer was sized on the way in. heap overflow in the KDC, PKINIT on.</p>
+      <p class="pen">no credentials, no trusted cert: names get compared before any signature is checked. 7.8 and earlier, fixed in 7.9</p>
+    </div>
+    <div class="art"><svg class="drawing" viewBox="0 0 1600 700" role="img" aria-label="four henry the eighths shoulder to shoulder, cut from the holbein portrait. the first is in his own colours, the rest in flat pop colours. their chests are lettered V, I, I, I. a dashed line marked buffer ends here falls before the fourth, who is mostly off the page">
+        <image href="assets/henrys.webp" width="1600" height="700"/>
+        <text class="shf mid" fill="#fff" stroke="#000" stroke-width="16" stroke-linejoin="round" paint-order="stroke" x="298" y="640" font-size="300" transform="rotate(-4 298 530)">V</text>
+        <text class="shf mid" fill="#fff" stroke="#000" stroke-width="16" stroke-linejoin="round" paint-order="stroke" x="770" y="648" font-size="300" transform="rotate(3 770 538)">I</text>
+        <text class="shf mid" fill="#fff" stroke="#000" stroke-width="16" stroke-linejoin="round" paint-order="stroke" x="1238" y="640" font-size="300" transform="rotate(-2 1238 530)">I</text>
+        <text class="shf mid" fill="#fff" stroke="#000" stroke-width="16" stroke-linejoin="round" paint-order="stroke" x="1574" y="650" font-size="300" transform="rotate(5 1574 540)">I</text>
+        <g class="mk">
+          <path class="bks" stroke-width="15" stroke-dasharray="2 30" d="M1470,14 V700"/>
+          <path class="pks" stroke-width="8" stroke-dasharray="2 30" d="M1470,14 V700"/>
+        </g>
+        <g transform="rotate(-87 1466 330)">
+          <rect fill="#151515" x="1300" y="298" width="336" height="64" rx="3"/>
+          <text class="hand wh" x="1316" y="346" font-size="56">buffer ends here</text>
+        </g>
+      </svg></div>
   </section>
 
   <div class="split s-new">
