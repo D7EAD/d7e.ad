@@ -397,6 +397,29 @@ svg .mid { text-anchor: middle; }
   .f-heim .typed { margin-top: .3rem; }
   .f-heim .pen { margin: 1.1rem 0 0; rotate: 2deg; }
 }
+.f-janus { --bg: #ff7a1a; padding: 2.2rem 0 0; }
+.jn__txt { padding: 0 clamp(1rem, 5vw, 4.5rem); }
+.jn__word { display: block; width: min(10.5rem, 46%); height: auto; overflow: visible; rotate: -3deg; }
+.f-janus .typed { max-width: 34rem; margin-top: .7rem; }
+.f-janus .pen { max-width: 28rem; margin: 1.2rem 0 0 8%; rotate: 1.5deg; }
+.f-janus .art { margin-top: -1.2rem; }
+.f-janus :focus-visible { outline-color: #000; }
+@media (min-width: 761px) and (max-width: 1199px) {
+  .jn__txt { display: grid; grid-template-columns: minmax(0, 34rem) minmax(0, 26rem); gap: 0 3rem; align-items: end; }
+  .f-janus .pen { margin: 0 0 .4rem; }
+  .f-janus .art { margin-top: -3.5rem; }
+}
+@media (min-width: 1200px) {
+  .f-janus { padding: 0; }
+  .jn__txt { position: absolute; inset: 0; z-index: 2; padding: 0; pointer-events: none; }
+  .jn__txt a { pointer-events: auto; }
+  .jn__a { position: absolute; left: 3.2%; top: 5.5%; width: 25.5%; }
+  .jn__word { width: 9.6vw; }
+  .f-janus .typed { margin-top: .5vw; font-size: clamp(1.35rem, 1.84vw, 2.3rem); }
+  .f-janus .typed .dymo { font-size: .86em; }
+  .f-janus .pen { position: absolute; right: 2.4%; top: 6%; width: 33.5%; max-width: none; margin: 0; font-size: clamp(1.6rem, 2.3vw, 2.8rem); rotate: 2deg; }
+  .f-janus .art { margin-top: 0; }
+}
 .s-new { --cols: 55fr 45fr; }
 .f-fprime { --bg: var(--blue); color: #fff; }
 .f-fprime .art { display: flex; align-items: center; gap: 1rem; }
