@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ff2a7f">
 <link rel="preload" href="assets/fonts/reenie-beanie-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=e8aa776ddb">
+<link rel="stylesheet" href="assets/site.css?v=3e06f3b4e6">
 <script src="assets/site.js?v=f5b4c39c39" defer></script>
 </head>
 <body>
@@ -652,6 +652,32 @@
         <g transform="rotate(-87 1466 330)">
           <rect fill="#151515" x="1300" y="298" width="336" height="64" rx="3"/>
           <text class="hand wh" x="1316" y="346" font-size="56">buffer ends here</text>
+        </g>
+      </svg></div>
+  </section>
+
+  <section class="fr f-janus">
+    <h2 class="sr">Janus WebRTC Server</h2>
+    <div class="jn__txt">
+      <div class="jn__a">
+        <svg class="jn__word" viewBox="0 0 250 118" aria-hidden="true" focusable="false"><text class="go" x="0" y="108" font-size="132">Janus</text></svg>
+        <p class="typed"><a class="dymo" href="https://github.com/D7EAD/CVE-2026-158941">CVE-2026-158941</a> the AudioBridge denoiser upsamples every frame into a buffer with room for 20 ms. an Opus packet can hold 120. anyone in the room can switch denoise on for themselves and send one.</p>
+      </div>
+      <p class="pen">two bytes, both frames empty: 120 ms of silence, written up to 7680 bytes past the end. fixed in 1.4.7 and 0.16.7</p>
+    </div>
+    <div class="art"><svg class="drawing" viewBox="0 0 1600 990" role="img" aria-label="marcel marceau, the mime, in a knit hat, both palms pressed flat against glass that is not there, eyes wide. the glass is cracking under his hands. one label says room for 20 ms, the other says 120 ms of silence">
+        <image href="assets/mime.webp" y="200" width="1600" height="794"/>
+        <g class="mk">
+          <path class="bks" stroke-width="9" d="M302,727 L208,726 L119,695 L38,697 L-64,687 M-64,687 L-85,665 L-104,637 L-136,607 M317,758 L261,824 L195,863 L125,927 L40,963 M261,824 L241,825 L209,832 L187,831 M40,963 L1,956 L-41,938 L-84,914 M353,772 L377,838 L400,907 L428,998 M377,838 L377,860 L365,892 L359,916 M400,907 L432,928 L456,935 L481,950 M428,998 L410,1030 L405,1069 L410,1096 M311,693 L256,648 L188,623 L142,610 M256,648 L244,651 L226,661 L212,663 M1226,706 L1294,732 L1350,776 L1417,829 L1479,863 M1294,732 L1324,716 L1361,684 L1384,666 M1350,776 L1368,813 L1372,863 L1361,902 M1479,863 L1493,905 L1494,934 L1496,970 M1209,738 L1261,802 L1298,864 L1334,942 L1341,1020 M1261,802 L1245,837 L1225,867 L1198,908 M1334,942 L1330,976 L1323,1005 L1321,1036 M1170,750 L1180,838 L1176,922 L1193,1005 M1180,838 L1163,850 L1132,861 L1105,871 M1176,922 L1157,934 L1136,938 L1108,941 M1193,1005 L1233,1006 L1274,995 L1306,986 M1219,674 L1263,642 L1292,603 L1320,556"/>
+          <path class="whs" stroke-width="4" d="M302,727 L208,726 L119,695 L38,697 L-64,687 M-64,687 L-85,665 L-104,637 L-136,607 M317,758 L261,824 L195,863 L125,927 L40,963 M261,824 L241,825 L209,832 L187,831 M40,963 L1,956 L-41,938 L-84,914 M353,772 L377,838 L400,907 L428,998 M377,838 L377,860 L365,892 L359,916 M400,907 L432,928 L456,935 L481,950 M428,998 L410,1030 L405,1069 L410,1096 M311,693 L256,648 L188,623 L142,610 M256,648 L244,651 L226,661 L212,663 M1226,706 L1294,732 L1350,776 L1417,829 L1479,863 M1294,732 L1324,716 L1361,684 L1384,666 M1350,776 L1368,813 L1372,863 L1361,902 M1479,863 L1493,905 L1494,934 L1496,970 M1209,738 L1261,802 L1298,864 L1334,942 L1341,1020 M1261,802 L1245,837 L1225,867 L1198,908 M1334,942 L1330,976 L1323,1005 L1321,1036 M1170,750 L1180,838 L1176,922 L1193,1005 M1180,838 L1163,850 L1132,861 L1105,871 M1176,922 L1157,934 L1136,938 L1108,941 M1193,1005 L1233,1006 L1274,995 L1306,986 M1219,674 L1263,642 L1292,603 L1320,556"/>
+        </g>
+        <g transform="rotate(-5 250 915)">
+          <rect fill="#151515" x="52" y="880" width="344" height="66" rx="3"/>
+          <text class="hand wh" x="68" y="929" font-size="58">room for 20 ms</text>
+        </g>
+        <g transform="rotate(6 1400 590)">
+          <rect class="pk" stroke="#000" stroke-width="5" x="1196" y="556" width="392" height="70" rx="3"/>
+          <text class="hand" fill="#000" x="1212" y="607" font-size="58">120 ms of silence</text>
         </g>
       </svg></div>
   </section>
