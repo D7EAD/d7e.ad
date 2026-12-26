@@ -420,6 +420,18 @@ svg .mid { text-anchor: middle; }
   .f-janus .pen { position: absolute; right: 2.4%; top: 6%; width: 33.5%; max-width: none; margin: 0; font-size: clamp(1.6rem, 2.3vw, 2.8rem); rotate: 2deg; }
   .f-janus .art { margin-top: 0; }
 }
+.f-charls { --bg: #bef500; padding: 2.2rem 0 0; }
+.cl__txt { padding: 0 clamp(1rem, 5vw, 4.5rem); }
+.cl__word { display: block; width: min(12.5rem, 54%); height: auto; overflow: visible; rotate: -3deg; }
+.f-charls .typed { max-width: 34rem; margin-top: .8rem; }
+.f-charls .pen { max-width: 28rem; margin: 1.2rem 0 0 8%; rotate: -1.5deg; }
+.f-charls .art { width: min(100%, 36rem); margin: 1.4rem auto 0; }
+.f-charls :focus-visible { outline-color: #000; }
+@media (min-width: 1000px) {
+  .f-charls { display: grid; grid-template-columns: minmax(0, 52fr) minmax(0, 48fr); align-items: end; padding-top: 1.6rem; }
+  .f-charls .art { grid-area: 1 / 1; width: min(94%, 44rem); margin: 0 auto; }
+  .cl__txt { grid-area: 1 / 2; align-self: center; padding: 0 clamp(1.6rem, 3.6vw, 4rem) 1.6rem .6rem; }
+}
 .s-new { --cols: 55fr 45fr; }
 .f-fprime { --bg: var(--blue); color: #fff; }
 .f-fprime .art { display: flex; align-items: center; gap: 1rem; }
